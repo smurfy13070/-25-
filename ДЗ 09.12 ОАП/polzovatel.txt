@@ -1,0 +1,8 @@
+s = input()
+
+for ch in s:
+    if not ('a' <= ch <= 'z' or '0' <= ch <= '9' or ch == '_'):
+        print("Неверный символ:", ch)
+        break
+else:
+    print("OK")

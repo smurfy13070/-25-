@@ -1,0 +1,15 @@
+words = []
+
+while True:
+    w = input()
+    if w == "стоп":     
+        break
+    words.append(w)
+
+longest = max(words, key=len)
+shortest = min(words, key=len)
+
+if set(shortest) <= set(longest):   
+    print("ДА")
+else:
+    print("НЕТ")

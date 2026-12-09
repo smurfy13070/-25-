@@ -1,0 +1,16 @@
+msg = input()
+
+try:
+    num = int(input())
+except:
+    print("ОШИБКА")
+    raise SystemExit
+
+letter = input()
+
+if len(letter) != 1 or num < 1 or num > len(msg):
+    print("ОШИБКА")                    
+elif msg[num - 1] == letter:
+    print("ДА")
+else:
+    print("НЕТ")

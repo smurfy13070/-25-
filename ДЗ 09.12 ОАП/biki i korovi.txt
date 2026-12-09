@@ -1,0 +1,8 @@
+s1 = input()
+s2 = input()
+
+bulls = sum(a == b for a, b in zip(s1, s2))  
+common = len(set(s1) & set(s2))              
+cows = common - bulls                        
+
+print(bulls, cows)

@@ -1,0 +1,9 @@
+n = int(input())
+
+for _ in range(n):
+    s = input()
+    if s.startswith("####"):
+        continue                 
+    if s.startswith("%%"):
+        s = s[2:]                
+    print(s)
