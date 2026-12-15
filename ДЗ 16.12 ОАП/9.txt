@@ -1,0 +1,9 @@
+def move(start, step=1, limit=5):
+    return list(range(start, limit, step))
+
+
+print(move(0))                         
+print(move(0, 2))                      
+print(move(0, 2, 5))                   
+print(move(limit=3, step=2, start=0))  
+print(move(1, limit=4))                

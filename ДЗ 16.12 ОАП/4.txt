@@ -1,0 +1,7 @@
+def hello(name, greeting="Здравствуйте", punctuation="!"):
+    print(f"{greeting}, {name}{punctuation}")
+
+
+hello("Алексей")
+hello("Елена", greeting="Привет")
+hello("Дмитрий", greeting="Добрый день", punctuation="...")

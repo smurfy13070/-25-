@@ -1,0 +1,10 @@
+def decorate(text, symbol="*", length=20):
+    if len(text) >= length:
+        return text
+    padding = length - len(text)
+    left = padding // 2
+    right = padding - left
+    return symbol * left + text + symbol * right
+
+
+print(decorate("PYTHON"))  

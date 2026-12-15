@@ -1,0 +1,17 @@
+def slice_text(text, start=0, end=None, step=1):
+    if not isinstance(text, str):
+        return "Ошибка: неверный тип аргумента"
+    if isinstance(start, bool) or not isinstance(start, int):
+        return "Ошибка: неверный тип аргумента"
+    if end is not None and (isinstance(end, bool) or not isinstance(end, int)):
+        return "Ошибка: неверный тип аргумента"
+    if isinstance(step, bool) or not isinstance(step, int):
+        return "Ошибка: неверный тип аргумента"
+    return text[start:end:step]
+
+
+print(slice_text("Программирование"))                  
+print(slice_text("Программирование", start=0, end=8))  
+print(slice_text("Программирование", start=1, end=10, step=2))  
+print(slice_text("Python", start=5, step=-1))         
+print(slice_text(12345))                               
