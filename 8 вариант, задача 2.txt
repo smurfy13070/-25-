@@ -1,0 +1,33 @@
+import math
+
+
+def parse_numbers(raw_line: str):
+    return [int(num_str) for num_str in raw_line.split()]
+
+
+def has_no_common_divisors(a: int, b: int):
+    return math.gcd(a, b) == 1
+
+
+def find_coprime_numbers(numbers: list[int]):
+    last_num = numbers[-1]
+    result = []
+
+    for num in numbers:
+        if has_no_common_divisors(num, last_num) and num not in result:
+            result.append(num)
+
+    return result
+
+
+def main():
+    raw_input = input().strip()
+    if not raw_input:
+        return
+    numbers = parse_numbers(raw_input)
+    answer = find_coprime_numbers(numbers)
+    print(*answer)
+
+
+if __name__ == "__main__":
+    main()

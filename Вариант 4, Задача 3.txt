@@ -1,0 +1,37 @@
+def filter_and_sort_words(line: str):
+    words = line.split("-")
+    target_char = words[-1][0].lower()
+    unique_words = set()
+
+    for word in words:
+        if target_char in word.lower():
+            unique_words.add(word)
+
+    return sorted(unique_words)
+
+
+def format_result(words: list[str], line_number: int):
+    result_line = " ".join(words)
+    if len(result_line) % line_number == 0:
+        return " ".join(word.capitalize() for word in words)
+    return result_line
+
+
+def main():
+    line_number = 1
+    results = []
+
+    while True:
+        line = input().strip()
+        if line == "42":
+            break
+        selected_words = filter_and_sort_words(line)
+        results.append(format_result(selected_words, line_number))
+        line_number += 1
+
+    for res in results:
+        print(res)
+
+
+if __name__ == "__main__":
+    main()
